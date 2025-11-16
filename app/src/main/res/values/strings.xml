@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Student Helper</string>
+
+    <string name="nav_cgpa">CGPA</string>
+    <string name="nav_attendance">Attendance</string>
+    <string name="nav_percentage">Percentage</string>
+    <string name="nav_unit">Unit Converter</string>
+
+    <string name="calculate">CALCULATE</string>
+    <string name="reset">RESET</string>
+    <string name="copy">COPY</string>
+    <string name="share">SHARE</string>
+</resources>

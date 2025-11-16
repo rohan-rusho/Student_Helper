@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@drawable/bg_background">
+
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:padding="12dp">
+        <TextView android:id="@+id/titleUnit" android:layout_width="0dp" android:layout_marginTop="40dp" android:layout_height="wrap_content" android:text="Unit Converter" android:textColor="@color/white" android:textSize="26sp" android:textStyle="bold" android:gravity="center" android:padding="12dp" app:layout_constraintTop_toTopOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent"/>
+
+        <androidx.cardview.widget.CardView android:id="@+id/inputCardUnit" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_marginTop="14dp" app:cardCornerRadius="12dp" app:cardElevation="6dp" app:layout_constraintTop_toBottomOf="@id/titleUnit" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout android:orientation="vertical" android:padding="14dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Value" android:textStyle="bold" android:textColor="@color/purple_text"/>
+                <EditText android:id="@+id/inputUnitValue" android:layout_width="match_parent" android:layout_height="44dp" android:hint="e.g. 1.5" android:inputType="numberDecimal" android:background="@drawable/rounded_input" android:padding="8dp"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="From" android:textStyle="bold" android:layout_marginTop="10dp" android:textColor="@color/purple_text"/>
+                <Spinner android:id="@+id/spinnerFromUnit" android:layout_width="match_parent" android:layout_height="44dp" android:entries="@array/unit_items_length" android:background="@drawable/rounded_input"/>
+
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="To" android:textStyle="bold" android:layout_marginTop="10dp" android:textColor="@color/purple_text"/>
+                <Spinner android:id="@+id/spinnerToUnit" android:layout_width="match_parent" android:layout_height="44dp" android:entries="@array/unit_items_length" android:background="@drawable/rounded_input"/>
+
+                <Button android:id="@+id/btnCalculateUnit" android:layout_width="match_parent" android:layout_height="44dp" android:text="@string/calculate" android:background="@drawable/blue_gradient" android:textColor="@color/white" android:layout_marginTop="12dp"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView android:id="@+id/resultCardUnit" android:layout_width="0dp" android:layout_height="wrap_content" app:cardCornerRadius="12dp" app:cardBackgroundColor="@color/card_bg" android:layout_marginTop="12dp" app:layout_constraintTop_toBottomOf="@id/inputCardUnit" app:layout_constraintStart_toStartOf="parent" app:layout_constraintEnd_toEndOf="parent">
+            <LinearLayout android:orientation="vertical" android:padding="12dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <TextView android:id="@+id/textUnitResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Result: --" android:textSize="18sp" android:textStyle="bold" android:gravity="center"/>
+                <TextView android:id="@+id/textUnitInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:layout_marginTop="6dp" android:gravity="center"/>
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center" android:layout_marginTop="10dp" android:weightSum="3">
+                    <Button android:id="@+id/btnCopyUnit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/copy" android:visibility="gone"/>
+                    <Button android:id="@+id/btnShareUnit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/share" android:visibility="gone" android:layout_marginStart="6dp" android:layout_marginEnd="6dp"/>
+                    <Button android:id="@+id/btnResetUnit" android:layout_width="0dp" android:layout_weight="1" android:layout_height="40dp" android:text="@string/reset"/>
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

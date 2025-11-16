@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/nav_cgpa" android:title="@string/nav_cgpa" android:icon="@android:drawable/ic_menu_agenda"/>
+    <item android:id="@+id/nav_attendance" android:title="@string/nav_attendance" android:icon="@android:drawable/ic_menu_recent_history"/>
+    <item android:id="@+id/nav_percentage" android:title="@string/nav_percentage" android:icon="@android:drawable/ic_menu_edit"/>
+    <item android:id="@+id/nav_unit" android:title="@string/nav_unit" android:icon="@android:drawable/ic_menu_compass"/>
+</menu>
